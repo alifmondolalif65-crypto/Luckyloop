@@ -8,7 +8,7 @@ import functools
 
 print = functools.partial(print, flush=True)
 
-SERVER_URL = "https://luckyloop-ttrr.onrender.com"
+SERVER_URL = "https://luckyloop-job-tracker-production-ab51599a.up.railway.app"
 PHPSESSID  = os.environ.get("MW_PHPSESSID", "srt20eij05ht4sjr3d2bg4fhcc")
 
 # ── ntfy নোটিফিকেশন ──────────────────────────────────
