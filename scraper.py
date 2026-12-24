@@ -9,7 +9,7 @@ import functools
 print = functools.partial(print, flush=True)
 
 SERVER_URL = "https://luckyloop-job-tracker-production-ab51599a.up.railway.app"
-PHPSESSID  = os.environ.get("MW_PHPSESSID", "srt20eij05ht4sjr3d2bg4fhcc")
+PHPSESSID  = os.environ.get("MW_PHPSESSID", "64nsu93l6451lg8b108seuj7qh")
 
 # ── ntfy নোটিফিকেশন ──────────────────────────────────
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "").strip()
